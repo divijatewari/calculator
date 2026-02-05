@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simple Calculator</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="container">
+<h1>Calculator</h1>
+<form id="calc-form" aria-label="Calculator">
+<div class="row">
+<label for="a">First number</label>
+<input id="a" name="a" type="text" inputmode="decimal" autocomplete="off">
+</div>
+<div class="row">
+<label for="op">Operation</label>
+<select id="op" name="op">
+<option value="add">+</option>
+<option value="sub">−</option>
+<option value="mul">×</option>
+<option value="div">÷</option>
+</select>
+</div>
+<div class="row">
+<label for="b">Second number</label>
+<input id="b" name="b" type="text" inputmode="decimal" autocomplete="off">
+</div>
+<div class="actions">
+<button type="button" id="compute">Compute</button>
+<button type="button" id="clear">Clear</button>
+</div>
+</form>
+<section class="result" aria-live="polite" role="status">
+<div id="result-value"></div>
+<div id="result-error" class="error"></div>
+</section>
+<section class="history">
+<h2>History</h2>
+<ul id="history-list"></ul>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
